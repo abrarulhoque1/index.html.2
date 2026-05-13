@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameTop BD | Manual Top-Up & Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header reveal">
+      <div class="brand">
+        <div class="brand-mark">GT</div>
+        <div>
+          <p class="brand-title">GameTop BD</p>
+          <p class="brand-subtitle">Manual Top-Up + Marketplace</p>
+        </div>
+      </div>
+      <nav class="top-nav">
+        <a href="#order">Order</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+    </header>
+
+    <section class="hero-section reveal" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Dark Neon Gaming | High Converting UI</p>
+        <h1>Manual Top-Up + Payment Proof<br /><span>With Live Chat & Trust Signals</span></h1>
+        <p>Order now, pay via bKash/Nagad, upload transaction proof, and get manual delivery by our reseller team.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary">Place Order</a>
+          <a href="#dashboard" class="btn btn-secondary">Order Dashboard</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="scene-card">
+          <div class="scene-top">
+            <div class="scene-label">PUBG / Free Fire Top-Up</div>
+            <div class="scene-badge">Manual Delivery</div>
+          </div>
+          <div class="scene-body">
+            <div class="scene-glow"></div>
+            <div class="scene-orb"></div>
+            <div class="scene-stats">
+              <div>
+                <span>500 UC</span>
+                <p>Popular</p>
+              </div>
+              <div>
+                <span>৳ 620</span>
+                <p>Instant order</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-badges">
+          <span>Live Chat Support</span>
+          <span>Proof Upload</span>
+          <span>Referral Bonus</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-grid reveal">
+      <article class="info-card">
+        <h3>Manual Top-Up System</h3>
+        <p>Game name, UID, amount লিখে অর্ডার দিন, পেমেন্ট নাম্বার দিয়ে প্রুফ আপলোড করুন, আর Manual delivery নিন.</p>
+      </article>
+      <article class="info-card">
+        <h3>bKash / Nagad Payment</h3>
+        <p>Send money to merchant number, তারপর screenshot proof আপলোড করুন। Auto verify শুরুর পর একই ফ্লো ব্যবহার করা যাবে।</p>
+      </article>
+      <article class="info-card">
+        <h3>Order Dashboard</h3>
+        <p>Pending, approved, delivered অর্ডার দেখার ড্যাশবোর্ড। Status tracking + proof preview।</p>
+      </article>
+      <article class="info-card">
+        <h3>Market & Subscription</h3>
+        <p>Gaming ID sell, item offers, monthly diamond subscription এবং referral income প্ল্যান।</p>
+      </article>
+    </section>
+
+    <section class="order-section reveal" id="order">
+      <div class="section-heading">
+        <span class="eyebrow">Manual Top-Up</span>
+        <h2>Order form</h2>
+        <p>Game, UID, amount, payment method এবং screenshot proof দিন। Manual top-up team আপনার জন্য কাজ করবে।</p>
+      </div>
+      <div class="order-grid">
+        <form class="order-form glass-panel" id="orderForm">
+          <div class="field-group">
+            <label>Game name</label>
+            <select id="gameName" required>
+              <option value="PUBG MOBILE">PUBG MOBILE</option>
+              <option value="Free Fire">Free Fire</option>
+              <option value="COD Mobile">COD Mobile</option>
+              <option value="Mobile Legends">Mobile Legends</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label>UID / User ID</label>
+            <input type="text" id="userUid" placeholder="Enter your game UID" required />
+          </div>
+          <div class="field-group">
+            <label>Amount (৳)</label>
+            <input type="number" id="orderAmount" min="10" step="10" placeholder="620" required />
+          </div>
+          <div class="field-group">
+            <label>Payment method</label>
+            <div class="payment-switch" id="orderPaymentMethod">
+              <button type="button" class="payment-pill active" data-method="bKash">bKash</button>
+              <button type="button" class="payment-pill" data-method="Nagad">Nagad</button>
+            </div>
+          </div>
+          <div class="field-group">
+            <label>Send money to</label>
+            <div class="payment-info">
+              <div><strong>bKash:</strong> 01712-345678</div>
+              <div><strong>Nagad:</strong> 01812-987654</div>
+            </div>
+          </div>
+          <div class="field-group">
+            <label>Transaction reference / Txn no.</label>
+            <input type="text" id="txnRef" placeholder="TXN12345678" required />
+          </div>
+          <div class="field-group">
+            <label>Transaction proof (send money screenshot)</label>
+            <input type="file" id="proofFile" accept="image/*" required />
+          </div>
+          <div class="field-group">
+            <label>Before top-up screenshot</label>
+            <input type="file" id="beforeFile" accept="image/*" />
+          </div>
+          <div class="field-group">
+            <label>After top-up screenshot</label>
+            <input type="file" id="afterFile" accept="image/*" />
+          </div>
+          <div class="field-group">
+            <label>Referral code</label>
+            <input type="text" id="referralCode" placeholder="Auto generated" readonly />
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Submit Order</button>
+          <p class="form-note">আপনার অর্ডার সিস্টেমে সংরক্ষণ হবে, manual verification এর পরে সঠিক status দেখাবে।</p>
+          <p class="form-status" id="orderStatus"></p>
+        </form>
+
+        <div class="order-guide glass-panel">
+          <div class="guide-card">
+            <h3>Live Support</h3>
+            <p>WhatsApp অথবা Messenger এ দ্রুত যোগাযোগ করুন। Manual delivery confirmation দিয়ে আপনি top-up পাবেন।</p>
+            <div class="chat-links">
+              <a href="https://wa.me/8801712345678" target="_blank">WhatsApp</a>
+              <a href="https://m.me/yourpage" target="_blank">Messenger</a>
+            </div>
+          </div>
+          <div class="guide-card">
+            <h3>How it works</h3>
+            <ol>
+              <li>Order ফরম পূরণ করুন</li>
+              <li>পেমেন্ট পাঠিয়ে screenshot আপলোড করুন</li>
+              <li>Manual top-up confirmed হলে delivery পাবেন</li>
+            </ol>
+          </div>
+          <div class="guide-card">
+            <h3>Trust signals</h3>
+            <p>Screenshot proof, review section, manual verification statuses এবং referral bonus থাকার ফলে conversion বাড়ে।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-section reveal" id="dashboard">
+      <div class="section-heading">
+        <span class="eyebrow">Order Dashboard</span>
+        <h2>Live order status</h2>
+        <p>আপনার অর্ডার পেন্ডিং, প্রসেসিং, delivered status এবং proof preview দেখতে পারবেন।</p>
+      </div>
+      <div class="dashboard-panel glass-panel">
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Game</th>
+              <th>UID</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Proof</th>
+            </tr>
+          </thead>
+          <tbody id="orderTableBody"></tbody>
+        </table>
+        <p class="empty-state" id="emptyOrders">কোনো অর্ডার এখনও তৈরি করা হয়নি।</p>
+      </div>
+    </section>
+
+    <section class="market-section reveal" id="marketplace">
+      <div class="section-heading">
+        <span class="eyebrow">Gaming Marketplace</span>
+        <h2>Buy / Sell IDs & Items</h2>
+        <p>Premium game accounts, skins, and monthly diamond subscription offers।</p>
+      </div>
+      <div class="market-grid">
+        <article class="market-card">
+          <h3>PUBG Elite ID</h3>
+          <p>1200 UC + legendary skins + rank ready.</p>
+          <span>৳ 3,800</span>
+          <button class="btn btn-secondary">Buy Now</button>
+        </article>
+        <article class="market-card featured">
+          <h3>Free Fire Diamond Pack</h3>
+          <p>Monthly subscription - daily diamond reward.</p>
+          <span>৳ 850 / মাস</span>
+          <button class="btn btn-primary">Subscribe</button>
+        </article>
+        <article class="market-card">
+          <h3>COD Mobile Skin Set</h3>
+          <p>Legendary weapon skins + character bundle.</p>
+          <span>৳ 1,500</span>
+          <button class="btn btn-secondary">Buy Now</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="reviews-section reveal" id="reviews">
+      <div class="section-heading">
+        <span class="eyebrow">User Reviews</span>
+        <h2>Trusted by Gamers</h2>
+        <p>Customer proof and testimonial section with screenshot delivery confidence.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-panel glass-panel">
+          <h3>Submit a review</h3>
+          <form id="reviewForm">
+            <label>
+              Name
+              <input type="text" id="reviewName" placeholder="Your name" required />
+            </label>
+            <label>
+              Review
+              <textarea id="reviewText" rows="4" placeholder="What did you like?" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Post Review</button>
+            <p class="review-status" id="reviewStatus"></p>
+          </form>
+        </div>
+        <div class="review-list glass-panel" id="reviewList">
+          <article class="review-card">
+            <p>"Manual top-up নিয়েছি, proof চাইলেই শহরেই রিচার্জ হয়।"</p>
+            <footer>— Hasan, Dhaka</footer>
+          </article>
+          <article class="review-card">
+            <p>"bKash দিয়ে payment করে screenshot দিয়ে দিলাম, delivery দ্রুত হয়েছে।"</p>
+            <footer>— Riya, Chittagong</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="referral-section reveal">
+      <div class="referral-panel glass-panel">
+        <h2>Referral System</h2>
+        <p>Refer friends, earn commission on every order they place.</p>
+        <div class="referral-box">
+          <div>
+            <span>Your code</span>
+            <strong id="displayReferralCode">GT2026</strong>
+          </div>
+          <button class="btn btn-secondary" id="copyReferralBtn">Copy Link</button>
+        </div>
+        <p class="referral-note">Share this link on Facebook/WhatsApp and get extra income when referral completes a top-up.</p>
+      </div>
+    </section>
+
+    <footer class="site-footer reveal">
+      <div>
+        <p>© 2026 GameTop BD — Manual top-up, marketplace, subscription & referral ready.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#order">Order</a>
+        <a href="#dashboard">Dashboard</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-pH5ZrGqOSKxluS8u+Gw/I7A37Ka1v6ZHMdTMtkG2PvMjU7Q9cWuOWcJlteqy1vC40UHv9n7cQ7h2hDYHP2iK2w==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" integrity="sha512-5bBQeJLMQNFa9DPi4/yD1n+iyBlt8NHUx/pP8wgrPb1HE5X9D5OYtQWqVWZDXG4gSFZ0urC4A3nbnHJBuPNPNw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>

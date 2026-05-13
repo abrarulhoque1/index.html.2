@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | GreenNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="shop-page">
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">GreenNest</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div class="navbar-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle dark mode">☀️</button>
+          <button id="cartToggle" class="icon-button cart-button" aria-label="Open cart">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="progress-bar" id="scrollProgress"></div>
+    <div class="toast-container" id="toastContainer"></div>
+    <div class="cart-preview" id="cartPreview"></div>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <span class="eyebrow">Shop</span>
+          <h1>Find the perfect plant for your home</h1>
+          <p>Search by name, category, price or size. Your favorite plants are saved in the wishlist and your cart stays synced.</p>
+        </div>
+      </section>
+
+      <section class="shop-panel">
+        <div class="container shop-panel-grid">
+          <aside class="shop-filters">
+            <div class="filter-card reveal">
+              <label for="searchInput">Search plant</label>
+              <input id="searchInput" type="search" placeholder="Search by name..." />
+            </div>
+            <div class="filter-card reveal">
+              <label for="categoryFilter">Category</label>
+              <select id="categoryFilter">
+                <option value="all">All categories</option>
+                <option value="Indoor">Indoor</option>
+                <option value="Outdoor">Outdoor</option>
+              </select>
+            </div>
+            <div class="filter-card reveal">
+              <label for="sizeFilter">Size</label>
+              <select id="sizeFilter">
+                <option value="all">All sizes</option>
+                <option value="Small">Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+              </select>
+            </div>
+            <div class="filter-card reveal">
+              <div class="range-header">
+                <label for="priceRange">Price range</label>
+                <span id="priceValue">$120</span>
+              </div>
+              <input id="priceRange" type="range" min="20" max="120" value="120" />
+            </div>
+          </aside>
+
+          <section class="shop-results">
+            <div class="results-header reveal">
+              <p id="resultsCount">Showing 0 plants</p>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">GreenNest</a>
+          <p>Premium indoor plants for calm, modern homes.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="shop.html">Shop</a>
+          <a href="index.html">Home</a>
+          <a href="wishlist.html">Wishlist</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>hello@greennest.com</p>
+          <p>+1 (555) 123-4567</p>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-note">© 2026 GreenNest. Designed for premium plant lovers.</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

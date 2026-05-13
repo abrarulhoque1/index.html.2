@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product | GreenNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="product-page">
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">GreenNest</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div class="navbar-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle dark mode">☀️</button>
+          <button id="cartToggle" class="icon-button cart-button" aria-label="Open cart">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="progress-bar" id="scrollProgress"></div>
+    <div class="toast-container" id="toastContainer"></div>
+    <div class="cart-preview" id="cartPreview"></div>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <span class="eyebrow">Product details</span>
+          <h1 id="productTitle">Loading product...</h1>
+        </div>
+      </section>
+
+      <section class="product-detail-section">
+        <div class="container product-detail-grid">
+          <div class="product-gallery reveal" id="productGallery"></div>
+          <div class="product-meta reveal" id="productMeta"></div>
+        </div>
+      </section>
+
+      <section class="recommendations reveal">
+        <div class="container">
+          <span class="eyebrow">You may also like</span>
+          <h2>More plants to explore</h2>
+          <div class="product-grid" id="detailSuggestions"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">GreenNest</a>
+          <p>Premium indoor plants for calm, modern homes.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="shop.html">Shop</a>
+          <a href="index.html">Home</a>
+          <a href="wishlist.html">Wishlist</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>hello@greennest.com</p>
+          <p>+1 (555) 123-4567</p>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-note">© 2026 GreenNest. Designed for premium plant lovers.</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
